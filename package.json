@@ -1,0 +1,39 @@
+{
+  "name": "pedibot-api",
+  "version": "1.0.0",
+  "description": "Bot de WhatsApp de PediBot: toma pedidos con IA, genera tickets PDF y envía recordatorios.",
+  "main": "src/app.js",
+  "type": "module",
+  "scripts": {
+    "dev": "nodemon ./src/app.js",
+    "start": "node ./src/app.js",
+    "lint": "eslint .",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@builderbot/bot": "^1.3.0",
+    "@builderbot/provider-meta": "^1.3.0",
+    "@supabase/supabase-js": "^2.57.4",
+    "axios": "^1.12.2",
+    "dotenv": "^17.2.2",
+    "express": "^5.1.0",
+    "groq-sdk": "^0.32.0",
+    "luxon": "^3.7.2",
+    "node-cron": "^3.0.3",
+    "openai": "^5.20.2",
+    "pdfkit": "^0.17.2",
+    "pg": "^8.16.3"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.5",
+    "eslint": "^9.39.5",
+    "globals": "^16.5.0",
+    "nodemon": "^3.1.0",
+    "vitest": "^3.2.7"
+  },
+  "author": "Angel Iván Ortega Chavarría (ivx)",
+  "license": "UNLICENSED",
+  "engines": {
+    "node": ">=22"
+  }
+}
